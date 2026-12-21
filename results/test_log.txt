@@ -1,0 +1,17 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_api (test_project.Tests.test_api) ... ok
+test_checkpoint_recommendation (test_project.Tests.test_checkpoint_recommendation) ... ok
+test_cold_user_fallback (test_project.Tests.test_cold_user_fallback) ... ok
+test_dataset_counts (test_project.Tests.test_dataset_counts) ... ok
+test_equivalent_vectorized_inference (test_project.Tests.test_equivalent_vectorized_inference) ... ok
+test_negative_excludes_known (test_project.Tests.test_negative_excludes_known) ... ok
+test_reproducible_subsets (test_project.Tests.test_reproducible_subsets) ... ok
+test_split_disjoint (test_project.Tests.test_split_disjoint) ... ok
+test_app_interaction (test_streamlit.StreamlitTests.test_app_interaction) ... 2026-12-21 21:37:56.885 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 9.681s
+
+OK

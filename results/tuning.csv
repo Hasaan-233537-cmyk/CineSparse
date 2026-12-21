@@ -1,0 +1,11 @@
+kind,level,run,mode,seed,retained,best_epoch,val_ndcg,seconds,dim,hidden,dropout,bn,lr,optimizer,batch,decay,neg,epochs
+tune,0.1,tune_base,hybrid,42,44433,4,0.36786565849977354,2.25,16,32,0.1,False,0.008,Adam,8192,1e-06,1,4
+tune,0.1,tune_lr_low,hybrid,42,44433,4,0.2777124259333841,3.06,16,32,0.1,False,0.002,Adam,8192,1e-06,1,4
+tune,0.1,tune_sgd,hybrid,42,44433,4,0.08436762178930467,2.79,16,32,0.1,False,0.08,SGD,8192,1e-06,1,4
+tune,0.1,tune_batch_small,hybrid,42,44433,2,0.37540069881603605,2.62,16,32,0.1,False,0.008,Adam,2048,1e-06,1,4
+tune,0.1,tune_dropout_high,hybrid,42,44433,4,0.3658312938854037,2.26,16,32,0.35,False,0.008,Adam,8192,1e-06,1,4
+tune,0.1,tune_weight_decay,hybrid,42,44433,4,0.17154463865884206,2.36,16,32,0.1,False,0.008,Adam,8192,0.001,1,4
+tune,0.1,tune_batchnorm,hybrid,42,44433,4,0.375378814154776,3.72,16,32,0.1,True,0.008,Adam,8192,1e-06,1,4
+tune,0.1,tune_wide,hybrid,42,44433,4,0.37696686485554837,3.61,32,64,0.1,False,0.008,Adam,8192,1e-06,1,4
+tune,0.1,tune_neg2,hybrid,42,44433,4,0.3763063031987726,2.96,16,32,0.1,False,0.008,Adam,8192,1e-06,2,4
+tune,0.1,tune_short,hybrid,42,44433,2,0.29226840637508195,1.4,16,32,0.1,False,0.008,Adam,8192,1e-06,1,2

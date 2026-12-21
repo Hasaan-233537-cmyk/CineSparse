@@ -1,0 +1,27 @@
+{
+  "winner": "wide",
+  "config": {
+    "dim": 32,
+    "hidden": 64,
+    "dropout": 0.1,
+    "bn": false,
+    "lr": 0.008,
+    "optimizer": "Adam",
+    "batch": 8192,
+    "decay": 1e-06,
+    "neg": 1,
+    "epochs": 4
+  },
+  "validation_scores": {
+    "base": 0.36786565849977354,
+    "lr_low": 0.2777124259333841,
+    "sgd": 0.08436762178930467,
+    "batch_small": 0.37540069881603605,
+    "dropout_high": 0.3658312938854037,
+    "weight_decay": 0.17154463865884206,
+    "batchnorm": 0.375378814154776,
+    "wide": 0.37696686485554837,
+    "neg2": 0.3763063031987726,
+    "short": 0.29226840637508195
+  }
+}

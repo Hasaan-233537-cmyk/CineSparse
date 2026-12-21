@@ -1,0 +1,25 @@
+2026-12-21 21:39:58.609 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+STREAMLIT APPLICATION - automated widget execution
+User 1, Hybrid NeuMF, 100% retained:
+1 Shawshank Redemption, The (1994)
+2 Silence of the Lambs, The (1991)
+3 Shakespeare in Love (1998)
+4 American Beauty (1999)
+5 Star Wars: Episode VI - Return of the Jedi (1983)
+6 Braveheart (1995)
+7 Forrest Gump (1994)
+8 Jerry Maguire (1996)
+9 Raiders of the Lost Ark (1981)
+10 Beauty and the Beast (1991)
+User 2, Matrix Factorization, 25% retained:
+1 Godfather, The (1972)
+2 Star Wars: Episode IV - A New Hope (1977)
+3 Schindler's List (1993)
+4 Men in Black (1997)
+5 Back to the Future (1985)
+6 Fargo (1996)
+7 L.A. Confidential (1997)
+8 Terminator, The (1984)
+9 Princess Bride, The (1987)
+10 Being John Malkovich (1999)
+Both runs succeeded with 10 ranked cards and no Streamlit exceptions.

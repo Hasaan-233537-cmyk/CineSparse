@@ -1,0 +1,7 @@
+{
+  "api_status": 200,
+  "streamlit_status": 200,
+  "recommendations": 10,
+  "invalid_id_status": 404,
+  "invalid_k_status": 422
+}

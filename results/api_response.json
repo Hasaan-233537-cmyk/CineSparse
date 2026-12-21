@@ -1,0 +1,125 @@
+{
+  "user_id": 1,
+  "requested_model": "hybrid",
+  "model": "hybrid",
+  "retained_percent": 100,
+  "history_positives": 36,
+  "score_type": "preference_logit",
+  "recommendations": [
+    {
+      "rank": 1,
+      "movie_id": 318,
+      "title": "Shawshank Redemption, The (1994)",
+      "genres": [
+        "Drama"
+      ],
+      "year": 1994,
+      "score": 5.142739
+    },
+    {
+      "rank": 2,
+      "movie_id": 593,
+      "title": "Silence of the Lambs, The (1991)",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "year": 1991,
+      "score": 4.800661
+    },
+    {
+      "rank": 3,
+      "movie_id": 2396,
+      "title": "Shakespeare in Love (1998)",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "year": 1998,
+      "score": 4.696184
+    },
+    {
+      "rank": 4,
+      "movie_id": 2858,
+      "title": "American Beauty (1999)",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "year": 1999,
+      "score": 4.139433
+    },
+    {
+      "rank": 5,
+      "movie_id": 1210,
+      "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Romance",
+        "Sci-Fi",
+        "War"
+      ],
+      "year": 1983,
+      "score": 4.130784
+    },
+    {
+      "rank": 6,
+      "movie_id": 110,
+      "title": "Braveheart (1995)",
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "year": 1995,
+      "score": 4.043125
+    },
+    {
+      "rank": 7,
+      "movie_id": 356,
+      "title": "Forrest Gump (1994)",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "War"
+      ],
+      "year": 1994,
+      "score": 4.006244
+    },
+    {
+      "rank": 8,
+      "movie_id": 1393,
+      "title": "Jerry Maguire (1996)",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "year": 1996,
+      "score": 3.96779
+    },
+    {
+      "rank": 9,
+      "movie_id": 1198,
+      "title": "Raiders of the Lost Ark (1981)",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "year": 1981,
+      "score": 3.877835
+    },
+    {
+      "rank": 10,
+      "movie_id": 595,
+      "title": "Beauty and the Beast (1991)",
+      "genres": [
+        "Animation",
+        "Children's",
+        "Musical"
+      ],
+      "year": 1991,
+      "score": 3.867247
+    }
+  ]
+}

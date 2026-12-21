@@ -1,0 +1,60 @@
+{
+  "users": 6040,
+  "movies": 3883,
+  "ratings": 1000209,
+  "rating_counts": {
+    "1": 56174,
+    "2": 107557,
+    "3": 261197,
+    "4": 348971,
+    "5": 226310
+  },
+  "split": [
+    {
+      "all": 797758,
+      "positive": 469250
+    },
+    {
+      "all": 99692,
+      "positive": 53006
+    },
+    {
+      "all": 102759,
+      "positive": 53025
+    }
+  ],
+  "positive_users": [
+    6038,
+    5789,
+    5821
+  ],
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Children's",
+    "Comedy",
+    "Crime",
+    "Documentary",
+    "Drama",
+    "Fantasy",
+    "Film-Noir",
+    "Horror",
+    "Musical",
+    "Mystery",
+    "Romance",
+    "Sci-Fi",
+    "Thriller",
+    "War",
+    "Western"
+  ],
+  "year_min": 1919.0,
+  "year_max": 2000.0,
+  "hashes": {
+    "ratings.dat": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f",
+    "movies.dat": "0140fc2356357c1a851d0f52e893a1e4d3696df632c4141cea8d5bc3d621f0b9",
+    "users.dat": "1dc3a95300cb19f7c10e027daf29b8cdf1d908dab65b5edfb45950aa389a10a3"
+  },
+  "median_history": 47.0,
+  "torch": "2.16.0+cpu"
+}

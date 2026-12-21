@@ -1,0 +1,7 @@
+Copy the supplied MovieLens 1M files here:
+  ratings.dat
+  movies.dat
+  users.dat
+  README
+The raw dataset is not redistributed inside this project due to its license.
+If you do not have it, obtain MovieLens 1M from GroupLens: https://grouplens.org/datasets/movielens/1m/

@@ -1,0 +1,4 @@
+Verified 46 unique full-catalogue evaluations; 36 comparison/ablation model training records; 10 tuning runs; 46 saved learned checkpoints.
+All 5,821 eligible test users included in each run.
+All ranking metrics within [0,1].
+Main conditions contain all specified seeds.
