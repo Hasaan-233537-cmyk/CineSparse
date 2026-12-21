@@ -6,7 +6,7 @@ Muhammad Hasaan (233537) · Talha bin Naseer Bodla (233509)
 ## Start here (Windows)
 1. Extract the ZIP to a normal folder such as Desktop\CineSparse. Do not run the project inside the ZIP.
 2. Install Python 3.11 or 3.12 (64-bit) from https://www.python.org/downloads/ and check **Add Python to PATH** during installation.
-3. Copy your four supplied MovieLens files (ratings.dat, movies.dat, users.dat, README) into the project's `data` folder. The raw dataset is not included because its license prohibits redistribution without permission.
+3. The MovieLens files (ratings.dat, movies.dat, users.dat, and README) are included in the project's `data` folder. This repository's copy was included with separate permission; the dataset's original license still applies to any further redistribution or commercial use.
 4. Double-click `setup.bat` once. It creates an isolated Python environment and installs CPU PyTorch and the other dependencies. Internet is required for installation.
 5. Double-click `run_app.bat`. Streamlit opens at http://localhost:8501. Set a user ID, model and retained training fraction in the sidebar.
 6. For the REST API, double-click `run_api.bat` in a separate window. Open http://localhost:8000/docs and try GET /recommend/{user_id}. Use user 1, model hybrid, level 10 or 100, k 10.
@@ -65,4 +65,4 @@ The notebook `CineSparse_Phase2.ipynb` provides a guided workflow through the sa
 - `Phase_2_Report.pdf` — method, quantitative results, limitations and deployment.
 
 ## Dataset acknowledgement
-F. Maxwell Harper and Joseph A. Konstan (2015), The MovieLens Datasets: History and Context, ACM Transactions on Interactive Intelligent Systems, 5(4), Article 19. DOI: 10.1145/2827872. GroupLens, University of Minnesota. Research use only; no endorsement implied. The supplied dataset's original license applies. Do not redistribute raw data or commercially deploy this demonstration without appropriate permission.
+F. Maxwell Harper and Joseph A. Konstan (2015), The MovieLens Datasets: History and Context, ACM Transactions on Interactive Intelligent Systems, 5(4), Article 19. DOI: 10.1145/2827872. GroupLens, University of Minnesota. No endorsement implied. The supplied dataset's original license applies; obtain appropriate permission before further redistribution or commercial use.
